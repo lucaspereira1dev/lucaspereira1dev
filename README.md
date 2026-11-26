@@ -63,8 +63,7 @@ TailwindCSS &nbsp;·&nbsp; REST APIs
 
 **`CURRENTLY`**
 
-CTO de Infraestrutura — Mangue House<br/>
-CTO — Marduk.AI (GCP Deep Tech)<br/>
+CTO — Marduk.AI<br/>
 Líder do Eixo de Capital — InovaHub Jaboatão dos Guararapes
 
 <br/>
